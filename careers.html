@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Options</title>
+    <link rel="stylesheet" href="career.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Choose Your Dream Career!</h1>
+        <div class="career-buttons">
+            <button class="career-btn" onclick="goToGame('doctor')">👩‍⚕️ Doctor</button>
+            <button class="career-btn" onclick="goToGame('engineer')">👷‍♂️ Engineer</button>
+            <button class="career-btn" onclick="goToGame('artist')">🎨 Artist</button>
+            <button class="career-btn" onclick="goToGame('chef')">👩‍🍳 Chef</button>
+            <button class="career-btn" onclick="goToGame('cricketer')">🏏 Cricketer</button>
+            <button class="career-btn" onclick="goToGame('astronaut')">👨‍🚀 Astronaut</button>
+            <button class="career-btn" onclick="goToGame('scientist')">🔬 Scientist</button>
+            <button class="career-btn" onclick="goToGame('teacher')">👩‍🏫 Teacher</button>
+        </div>
+    </div>
+
+    <script>
+        function goToGame(career) {
+            window.location.href = career + 'game.html';
+        }
+    </script>
+</body>
+</html>

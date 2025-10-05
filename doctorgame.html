@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Word Matching Game</title>
+    <link rel="stylesheet" href="doctorgame.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Doctor Word Matching Game</h1>
+        <p>Match the medical terms with their tools:</p>
+
+        <!-- Word Matching Section -->
+        <div id="word-pair-section">
+            <div class="word-pair-section">
+                <div class="column" id="left-column">
+                    <h2>Medical Terms</h2>
+                    <!-- Words to be dragged will appear here -->
+                </div>
+                <div class="column" id="right-column">
+                    <h2>Tools</h2>
+                    <!-- Drop targets will appear here -->
+                </div>
+            </div>
+            <button class="check-btn">Check Answers</button>
+            
+            <!-- Star Rating Section -->
+            <div class="star-container">
+                <h2>Accomplishment Stars</h2>
+                <div class="stars" id="star-rating"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="doctorgame.js"></script>
+</body>
+</html>

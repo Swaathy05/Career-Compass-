@@ -1,0 +1,115 @@
+/* Add styles for the star container and star rating */
+.star-container {
+    margin-top: 30px;
+    display: none; /* Initially hidden */
+}
+
+.stars {
+    font-size: 40px;
+    color: #FFD700;
+}
+
+body {
+    background-color: #f0f9ff;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-align: center;
+    background-image: url('main3background.jpeg'); /* Set your background image here */
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; /* Full viewport height */
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #e73f29;
+    padding: 10px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.game-container {
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.word-pair-section {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.column {
+    border: 2px solid #e6b9066b;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    min-height: 200px;
+    background-color: #e3f2fd;
+}
+
+h1 {
+    color: #e11b1b;
+}
+
+h2 {
+    color: #1e88e5;
+    font-size: 24px;
+}
+
+.word {
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #bbdefb;
+    cursor: grab;
+    font-size: 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.word:hover {
+    background-color: #64b5f6;
+}
+
+.drop-target {
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #bbdefb;
+    font-size: 20px;
+    border-radius: 5px;
+    min-height: 40px;
+    transition: background-color 0.3s ease;
+}
+
+.drop-target:hover {
+    background-color: #64b5f6;
+}
+
+.check-btn {
+    background-color: #42a5f5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.check-btn:hover {
+    background-color: #1e88e5;
+}

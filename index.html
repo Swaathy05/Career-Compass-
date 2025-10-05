@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Doll</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bg-music" src="bgmusic.mp3" loop></audio>
+    <!-- Pop-up Sound -->
+    <audio id="pop-sound" src="pop-39222.mp3"></audio>
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#profile">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="left-buttons">
+            <button class="btn" onclick="playPopAndRedirect('alphabets.html')">Alphabets</button>
+            <button class="btn" onclick="playPopAndRedirect('Tables.html')">Tables</button>
+            <button class="btn" onclick="playPopAndRedirect('careers.html')">Wordgame</button>
+            <button class="btn" onclick="playPopAndRedirect('arts-video.html')">Arts</button>
+        </div>
+
+        <div class="doll-container">
+            <img src="doll.jpeg" alt="Thinking Doll" class="doll">
+            <div id="bubbles" class="thought-bubbles"></div>
+        </div>
+
+        <div class="right-buttons">
+            <button class="btn" onclick="playPopAndRedirect('jigsaw.html')">Jigsaw Puzzle</button>
+            <button class="btn" onclick="playPopAndRedirect('brainboost.html')">BrainBoost</button>
+
+            <button class="btn" onclick="playPopAndRedirect('storytime.html')">Storytime</button>
+            <button class="btn" onclick="playPopAndRedirect('picture-description.html')">Picture Description</button>
+        </div>
+    </div>
+
+    <script>
+        // Function to play the pop sound and redirect after a delay
+        function playPopAndRedirect(page) {
+            const popSound = document.getElementById('pop-sound');
+            popSound.currentTime = 0;  // Reset the sound to start from the beginning
+            popSound.play();           // Play the pop sound
+
+            // Delay the redirection by 300ms
+            setTimeout(function() {
+                window.location.href = page;
+            }, 3);  // 300ms delay
+        }
+
+        // Function to play the pop sound only (for non-redirecting buttons)
+        function playPopSound() {
+            const popSound = document.getElementById('pop-sound');
+            popSound.currentTime = 0;
+            popSound.play();
+        }
+
+        // Career options data
+        const careers = [
+            { name: "Doctor", icon: "doctor.jpeg" },
+            { name: "Engineer", icon: "engineer.jpeg" },
+            { name: "Artist", icon: "artist.jpeg" },
+            { name: "Teacher", icon: "teacher.jpeg" },
+            { name: "Scientist", icon: "scientist.jpeg" }
+        ];
+
+        // Function to handle bubble click event and redirect to a new page with levels
+        function handleBubbleClick(careerName) {
+            window.location.href = `levels.html?career=${encodeURIComponent(careerName)}`;
+        }
+
+        // Function to create and display bubbles
+        function addBubbles() {
+            const bubblesContainer = document.getElementById("bubbles");
+
+            // Create bubble elements for each career
+            careers.forEach((career) => {
+                const bubble = document.createElement("div");
+                bubble.classList.add("bubble");
+                bubble.innerHTML = `
+                    <img src="${career.icon}" alt="${career.name}" class="icon-img">
+                    <p>${career.name}</p>
+                `;
+
+                // Add click event listener to redirect to a new page
+                bubble.addEventListener('click', function() {
+                    handleBubbleClick(career.name);
+                });
+
+                bubblesContainer.appendChild(bubble);
+            });
+
+            // Set main doll image and position bubbles around it
+            const dollImage = document.querySelector(".doll");
+            const dollRect = dollImage.getBoundingClientRect();
+            const dollCenterX = dollRect.left + dollRect.width / 2;
+            const dollCenterY = dollRect.top + dollRect.height / 2;
+
+            // Function to calculate circular positions
+            function calculateCircularPosition(angleInDegrees, radius, offsetX = 0, offsetY = 0) {
+                const angleInRadians = (angleInDegrees * Math.PI) / 180;
+                const x = dollCenterX + radius * Math.cos(angleInRadians) + offsetX;
+                const y = dollCenterY + radius * Math.sin(angleInRadians) + offsetY;
+                return { x, y };
+            }
+
+            // Adjust radius and offsets
+            const radius = 200; // Adjust radius for bubble placement
+            const xOffset = -350;  // Adjust X offset as needed
+            const yOffset = -50;  // Adjust Y offset as needed
+
+            const bubbles = document.querySelectorAll('.bubble');
+
+            // Position each bubble
+            bubbles.forEach((bubble, index) => {
+                const angle = (index * 360) / bubbles.length;
+                const { x, y } = calculateCircularPosition(angle, radius, xOffset, yOffset);
+                bubble.style.left = `${x}px`;
+                bubble.style.top = `${y}px`;
+
+                // Animate bubbles with a delay
+                setTimeout(() => {
+                    bubble.classList.add("show");
+                }, 100 * index);
+            });
+        }
+
+        // Optional: Start background music when the page loads
+        window.onload = function() {
+            const bgMusic = document.getElementById('bg-music');
+            bgMusic.volume = 0.5; // Adjust volume if needed
+            bgMusic.play();
+
+            addBubbles();  // Add this line to call the function when the page loads
+        };
+    </script>
+</body>
+</html>

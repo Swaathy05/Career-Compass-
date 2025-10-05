@@ -1,0 +1,116 @@
+/* General body styling */
+body {
+    font-family: 'Comic Sans MS', 'Arial', sans-serif; /* Fun and playful font */
+    background-color: #ffefd5; /* Soft pastel peach background */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    background-image: url('main3background.jpeg'); /* Set your background image here */
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; /* Full viewport height */
+}
+ 
+/* Container styling */
+.container {
+    margin-top: 50px; /* Adjust this value to move the content up or down */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* Heading styles */
+h1 {
+    font-size: 3em;
+    color: #9f0251; /* Bright pink color */
+    margin-bottom: 150px;
+    margin-top: 700;
+    text-shadow: 3px 3px #ffb6c1; /* Cute pink shadow effect */
+}
+
+/* Container for career buttons */
+.career-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Career buttons styling */
+.career-btn {
+    background-color: #ff0a0a; /* Banana yellow background */
+    color: #f7f7f8; /* Deep purple text */
+    padding: 20px 40px;
+    font-size: 1.4em;
+    border: none;
+    border-radius: 50px; /* Rounded pill-shaped buttons */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.15); /* Soft shadow for depth */
+    position: relative;
+    overflow: hidden;
+}
+
+/* Adding fun bubbles animation */
+.career-btn::before {
+    content: '';
+    position: absolute;
+    width: 300%;
+    height: 300%;
+    background: radial-gradient(circle, rgba(255,255,255,0.4), rgba(255,255,255,0));
+    top: -150%;
+    left: -150%;
+    transition: all 0.6s ease;
+}
+
+.career-btn:hover::before {
+    top: 0%;
+    left: 0%;
+    width: 150%;
+    height: 150%;
+}
+
+/* Button hover and click effects */
+.career-btn:hover {
+    background-color: #463801; /* Brighter yellow on hover */
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+.career-btn:active {
+    background-color: #ffb700; /* Slightly darker yellow on click */
+    transform: scale(0.98); /* Button shrink on click */
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .career-btn {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.1em;
+    }
+}
+
+/* Fun animation for buttons */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-15px);
+    }
+    60% {
+        transform: translateY(-7px);
+    }
+}
+
+/* Apply bounce effect on hover */
+.career-btn:hover {
+    animation: bounce 1s;
+}

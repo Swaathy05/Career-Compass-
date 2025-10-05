@@ -1,0 +1,77 @@
+/* Similar to doctorgame.css but with artist-specific colors */
+body {
+    background-color: #f9fbe7;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    background-image: url('main3background.jpeg'); /* Set your background image here */
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; /* Full viewport height */
+}
+
+.game-container {
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.word-pair-section {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.column {
+    border: 2px solid #d32f2f;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    min-height: 200px;
+    background-color: #fce4ec;
+}
+
+h1 {
+    color: #c2185b;
+}
+
+h2 {
+    color: #d32f2f;
+    font-size: 24px;
+}
+
+.word, .drop-target {
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #f48fb1;
+    cursor: grab;
+    font-size: 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.word:hover, .drop-target:hover {
+    background-color: #f06292;
+}
+
+.check-btn {
+    background-color: #c2185b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.check-btn:hover {
+    background-color: #ad1457;
+}
+
+.star-container {
+    margin-top: 30px;
+    display: none;
+}
+
+.stars {
+    font-size: 40px;
+    color: #FFD700;
+}

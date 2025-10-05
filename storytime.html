@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Story Time</title>
+    <link rel="stylesheet" href="storytime.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="title">Interactive Story Time</h1>
+        <p class="sub-title">Pick a story and enjoy the adventure!</p>
+
+        <div class="story-container">
+            <!-- Story 1: Image Story -->
+            <div class="story image-story">
+                <div class="story-content">
+                    <img src="story1.jpeg" alt="Story 1" class="story-image">
+                    <p class="story-caption">Once upon a time in a magical land...</p>
+                </div>
+            </div>
+
+            <!-- Story 2: Image Story -->
+            <div class="story image-story">
+                <div class="story-content">
+                    <img src="story2.jpeg" alt="Story 2" class="story-image">
+                    <p class="story-caption">A brave little bunny went on an adventure...</p>
+                </div>
+            </div>
+
+            <!-- Story 3: Video Story -->
+            <div class="story video-story">
+                <div class="story-content">
+                    <video controls class="story-video">
+                        <source src="story3.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <p class="story-caption">Watch how the young prince faced his fears...</p>
+                </div>
+            </div>
+
+            <!-- Story 4: Video Story -->
+            <div class="story video-story">
+                <div class="story-content">
+                    <video controls class="story-video">
+                        <source src="story4.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <p class="story-caption">A magical world of wizards and witches...</p>
+                </div>
+            </div>
+
+            <!-- Story 5: Video Story -->
+            <div class="story video-story">
+                <div class="story-content">
+                    <video controls class="story-video">
+                        <source src="story5.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <p class="story-caption">Follow the little dragon through the skies...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="storytime.js"></script>
+</body>
+</html>

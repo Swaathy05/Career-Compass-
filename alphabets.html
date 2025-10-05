@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alphabets</title>
+    <link rel="stylesheet" href="alphabets.css">  <!-- Correct link to alphabets.css -->
+</head>
+<body>
+    <!-- Video Background -->
+    <div class="video-background">
+        <video autoplay muted loop>
+            <source src="ABC Song with Balloons and Animals _ CoComelon Nursery Rhymes & Animal Songs.mp4" type="video/mp4"> <!-- Replace with your video file -->
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bg-audio" src="ABC Song with Balloons and Animals _ CoComelon Nursery Rhymes & Animal Songs (1).mp3" loop></audio> <!-- Replace 'your-audio-file.mp3' with your audio file -->
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#profile">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Alphabets</h1>
+        <div class="alphabet-container">
+            <!-- Alphabet letters will be inserted here by alphabets.js -->
+        </div>
+    </div>
+
+    <script src="alphabets.js"></script>  <!-- Correct link to alphabets.js -->
+
+    <script>
+        // Optional: Start background music when the page loads
+        window.onload = function() {
+            const bgAudio = document.getElementById('bg-audio');
+            bgAudio.volume = 0.5; // Adjust volume if needed
+            bgAudio.play();
+        };
+    </script>
+</body>
+</html>

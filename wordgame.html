@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Game</title>
+    <link rel="stylesheet" href="wordgame.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#profile">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="game-container">
+        <h1>Word Matching Game</h1>
+        <p>Drag and drop the words to match them!</p>
+        <div class="word-pair-section">
+            <div class="column" id="left-column">
+                <h2>Column 1</h2>
+                <!-- Words to be dragged will appear here -->
+            </div>
+            <div class="column" id="right-column">
+                <h2>Column 2</h2>
+                <!-- Drop targets will appear here -->
+            </div>
+        </div>
+        <button class="check-btn">Check Answers</button>
+        <!-- Star Rating section (hidden initially) -->
+        <div class="star-container">
+            <h2>Accomplishment Stars</h2>
+            <div class="stars" id="star-rating"></div>
+        </div>
+    </div>
+
+    <script src="wordgame.js"></script>
+</body>
+</html>

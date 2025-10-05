@@ -1,0 +1,302 @@
+/* Existing styles */
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: url('main3background.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+    overflow: hidden;
+}
+
+/* Header styling */
+header {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 10px 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #ff6f61;
+}
+
+/* Container and layout styles */
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    background-image: url('background.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+    position: relative;
+    width: 800px;
+    height: 500px;
+    margin-top: 80px;
+}
+
+/* Animation, bubbles, buttons */
+.doll-container {
+    position: absolute;
+}
+
+.doll {
+    width: 200px;
+    position: absolute;
+    animation: float 4s infinite ease-in-out;
+    left: 300px;
+    bottom: -350px;
+}
+
+/* Thought bubbles */
+.thought-bubbles {
+    position: absolute;
+    left: 50px;
+    height: 300px;
+    width: 100%;
+    overflow: visible;
+    margin-top: 50px;
+}
+
+.bubble {
+    display: inline-block;
+    background: rgba(131, 5, 5, 0.9);
+    border: 2px solid #690604;
+    border-radius: 50%;
+    padding: 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    position: absolute;
+    transform: translate(-50%, -50%) scale(0.8);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+    text-align: center;
+    vertical-align: middle;
+    left: 100px;
+}
+
+.bubble.show {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.bubble:hover {
+    transform: scale(1.2);
+    background-color: #ea4141;
+}
+
+.icon-img {
+    width: 50px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 1em;
+    color: #ff6f61;
+}
+
+/* Animations */
+@keyframes bounceIn {
+    0% { opacity: 0; transform: translateY(-2000px); }
+    60% { opacity: 1; transform: translateY(30px); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* Button styles */
+.left-buttons, .right-buttons {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.left-buttons {
+    left: -300px;
+}
+
+.right-buttons {
+    right: -300px;
+}
+
+.btn {
+    display: block;
+    margin: 10px 0;
+    padding: 10px 20px;
+    background: #d5382a;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background: #e55b50;
+    transform: scale(1.1);
+}
+
+.btn:focus {
+    outline: none;
+}
+
+.btn::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.5s, opacity 0.5s;
+    pointer-events: none;
+}
+
+.btn:active::after {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+}
+
+/* Cross-path level buttons */
+.level-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2000;
+}
+
+.level-btn {
+    background: #d5382a;
+    color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    padding: 20px;
+    margin: 10px;
+    font-size: 1.5em;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.level-btn:hover {
+    transform: scale(1.2);
+    background-color: #e55b50;
+}
+
+/* New styles for levels.html */
+#career-title {
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #333;
+}
+
+.level-buttons {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Alphabets Page */
+.alphabet-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-gap: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.alphabet-box {
+    background-color: #ffebcd;
+    color: #ff4500;
+    font-size: 40px;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.alphabet-box:hover {
+    transform: scale(1.1);
+    background-color: #9b670e;
+    cursor: pointer;
+}
+
+.alphabet-box.animated {
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* Back Button for Alphabets Page */
+.back-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.back-btn:hover {
+    background-color: #ff4500;
+}
